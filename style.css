@@ -414,8 +414,9 @@ hr {
     .plans-grid {
         grid-template-columns: 1fr 1fr 1fr;
     }
-    #testimonial {
-    text-align: center;
+    #testimonial .grid {
+        text-align: center;
+        align-items: center;
    }
     
 }
