@@ -10,6 +10,7 @@ html, body {
 picture, img {
     display: block;
     max-width: 100%;
+    border-radius: .5rem;
 }
 
 /*variables*/
@@ -18,7 +19,7 @@ picture, img {
     --neutral-700: hsl(195, 23%, 28%);
     --neutral-200: hsl(17, 12%, 89%);
     --neutral-100: hsl(17, 41%, 97%);
-    --neutral-0: hsl (0, 0%, 100%);
+    --neutral-0: hsl(0, 0%, 100%);
     --light-salmon-500: hsl(22, 99%,72%);
     --light-salmon-100: hsl(22, 100%,91%);
     --light-salmon-50: hsl(23, 100%,97%);
@@ -43,8 +44,8 @@ picture, img {
     --letter-spacing-2:-1px;
     --letter-spacing-3: -0.5px;
     
-    --ff-paragraph: "Inter", sans serif;
-    --ff-titles-buttons: "Martian Mono", sans serif;
+    --ff-paragraph: "Inter", sans-serif;
+    --ff-titles-buttons: "Martian Mono", sans-serif;
     --inline: clamp(1rem, 41.333vw + -17.083rem, 8.75rem);
     --block: clamp(4rem, 18.667vw + -4.167rem, 7.5rem);
 }
@@ -54,7 +55,7 @@ body {
     font-family: var(--ff-paragraph);
     background-color: var(--neutral-0);
     display: grid;
-    justify-items: center;
+    place-content: center;
 }
 h2 ,h3 {
     font-family: var(--ff-titles-buttons);
@@ -75,7 +76,6 @@ h2 {
     line-height: var(--line-height-1);
     letter-spacing: var(--letter-spacing-1);
     margin-block-end: 1.5rem;
-    max-width: 32rem;
 }
 h3 {
     font-size: var(--fs-4);
@@ -122,9 +122,6 @@ li {
     border: 2px solid var(--neutral-900);
     outline: 2px solid var(--neutral-700);
     outline-offset: 4px;
-}
-picture img {
-    border-radius: .5rem;
 }
 
 /*mobile design*/
@@ -319,7 +316,8 @@ footer .button:hover {
     background: linear-gradient(to right, hsl(195, 23%, 28%), hsl(194, 78%, 11%));
 }
 .arrow-down {
-    padding-inline: 1.5rem 3.5rem;
+    padding-inline-start: 1.5rem;
+    padding-inline-end: 3.5rem;
     position: relative;
 }
 .arrow-down::after {
@@ -371,6 +369,12 @@ hr {
 }
 
 @media (min-width: 62rem) {
+    .hero {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4rem;
+        align-items: center;
+    }
     #read-together .grid {
         grid-template-columns: 1fr 1fr;
         grid-template-areas: 'img text';
@@ -393,6 +397,7 @@ hr {
     #reading-journey .grid__text {
         display: grid;
         gap: 4rem;
+        place-items: center;
     }
     #reading-journey h2 {
         text-align: center;
@@ -409,7 +414,14 @@ hr {
         background-image: url(assets/images/pattern-arrow.svg);
         width: 77px;
         height: 20px;
-        left: 8rem;
+        left: 5rem;
+    }
+    #membership .grid {
+        display: grid;
+    }
+    #membership h2 {
+        text-align: center;
+        justify-self: center;
     }
     .plans-grid {
         grid-template-columns: 1fr 1fr 1fr;
@@ -417,8 +429,16 @@ hr {
     #testimonial .grid {
         text-align: center;
         align-items: center;
+        justify-items: center;
    }
-    
 }
+
+/* @media (min-width:73rem) {
+    #not-average h2 span::before {
+        top: 3.5rem;
+        left: -26rem;
+    } */
+    
+
 
 
